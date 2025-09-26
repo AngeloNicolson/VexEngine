@@ -29,6 +29,7 @@ Thumbs.db
 # Ignore configuration or sensitive information (adjust as needed)
 config.ini
 secrets.json
+.claude
 
 # Ignore dependencies (use specific files or directories based on your project setup)
 /vendor/

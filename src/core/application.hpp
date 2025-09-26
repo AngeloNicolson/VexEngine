@@ -1,41 +1,48 @@
+/**
+ * @file application.hpp
+ * @brief Application entry point and bootstrap for VexEngine
+ * @author Angelo Nicolson
+ * @date 2024
+ */
+
 #pragma once
 
-#include "../platform/Window.hpp"
-#include "../graphics/vulkan_device.hpp"
-#include "../renderer/renderer.hpp"
-#include "game_object.hpp"
+#include <memory>
 
-// std
-#include <vector>
-
-namespace GameEngine
+namespace VexEngine
 {
   namespace Core
   {
+    class Engine;
+    
+    /**
+     * @class Application
+     * @brief Main application class that bootstraps the engine
+     * 
+     * This class serves as the entry point for VexEngine. It creates
+     * the Engine instance and manages the main game loop. The current
+     * implementation creates a 10x10x10 grid of cubes (1000 total) 
+     * for performance testing.
+     */
     class Application
     {
     public:
-      static constexpr int WIDTH = 800;
-      static constexpr int HEIGHT = 600;
-
       Application();
       ~Application();
-
-      // Copy constructors (Because the app is now managing vulkan objects we need to delete copy constructors)
-      Application(const Platform::VulkanWindow&) = delete;
-
+      
+      // Delete copy constructors
+      Application(const Application&) = delete;
+      Application& operator=(const Application&) = delete;
+      
+      /**
+       * @brief Run the application
+       * Initializes the engine, creates test entities, and runs the game loop
+       */
       void run();
-
+      
     private:
-      void loadGameObjects();
-
-      Platform::VulkanWindow vulkanWindow{WIDTH, HEIGHT, "GhostEngine Window"};
-      Graphics::VulkanDevice vulkanDevice{vulkanWindow};
-      Renderer::Renderer renderer{vulkanWindow, vulkanDevice};
-
-      std::vector<GameObject> gameObjects;
+      std::unique_ptr<Engine> engine;
     };
-
+    
   } // namespace Core
-
-} // namespace GameEngine
+} // namespace VexEngine

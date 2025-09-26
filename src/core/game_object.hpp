@@ -1,6 +1,6 @@
 #pragma once
 
-#include "../graphics/mesh.hpp"
+#include "../rendering/mesh.hpp"
 
 // libs
 #include <glm/gtc/matrix_transform.hpp>

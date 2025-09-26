@@ -8,7 +8,7 @@
 
 int main()
 {
-  GameEngine::Core::Application app{};
+  VexEngine::Core::Application app{};
 
   try
     {
