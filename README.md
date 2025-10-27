@@ -42,6 +42,29 @@ ______________________________________________________________________
 
 ______________________________________________________________________
 
+## Branch: ray-tracing-version
+
+**This branch is a learning environment for implementing ray tracing from scratch.**
+
+The Vulkan display infrastructure is fully set up and working:
+- Window creation and event handling
+- Vulkan device, instance, and swap chain
+- Framebuffer presentation loop
+- Command buffer management
+
+**What's ready:** The skeleton for rendering pixels to screen via Vulkan.
+
+**What you implement:** Ray tracing logic including:
+- Ray structure (origin, direction)
+- Camera ray generation
+- Ray-object intersection tests (sphere, plane, triangle)
+- Lighting calculations
+- Pixel color output
+
+This branch removes shader-based rasterization to focus purely on CPU-based ray tracing education. The main branch contains the full rasterization-based engine.
+
+______________________________________________________________________
+
 ## About the Project
 
 WildCore_Engine is a personal project created to deepen my understanding of
