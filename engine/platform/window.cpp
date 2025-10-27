@@ -49,5 +49,10 @@ namespace GameEngine
       return window;
     }
 
+    void VulkanWindow::pollEvents()
+    {
+      glfwPollEvents();
+    }
+
   } // namespace Platform
 } // namespace GameEngine

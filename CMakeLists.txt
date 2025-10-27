@@ -39,17 +39,13 @@ target_link_libraries(vexengine PUBLIC
   Xi
 )
 
-# ===== GAME EXECUTABLE =====
-# Collect game source files
-file(GLOB_RECURSE GAME_SOURCES "game/*.cpp")
+# ===== MAIN EXECUTABLE =====
+add_executable(WildCore main.cpp)
 
-# Create game executable
-add_executable(CubeDemo ${GAME_SOURCES})
+# Link against engine
+target_link_libraries(WildCore PRIVATE vexengine)
 
-# Link game against engine
-target_link_libraries(CubeDemo PRIVATE vexengine)
-
-# Game include directories
-target_include_directories(CubeDemo PRIVATE
+# Include directories
+target_include_directories(WildCore PRIVATE
   ${CMAKE_CURRENT_SOURCE_DIR}
 )
