@@ -35,3 +35,7 @@ secrets.json
 /vendor/
 /node_modules/
 
+# Ignore project-specific directories
+MISC/BOOKS/
+
+.aider*

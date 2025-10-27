@@ -2,16 +2,16 @@
 
 <br />
 <div align="center">
-  <h1 align="center">VexEngine</h1>
+  <h1 align="center">WildCore_Engine</h1>
 
 <p align="center">
     A hands-on exploration of graphics programming and game engine development.
     <br/>
-    <a href="https://github.com/AngeloNicolson/VexEngine">Explore</a>
+    <a href="https://github.com/AngeloNicolson/WildCore_Engine">Explore</a>
     •
-    <a href="https://github.com/AngeloNicolson/VexEngine/issues">Report a Bug</a>
+    <a href="https://github.com/AngeloNicolson/WildCore_Engine/issues">Report a Bug</a>
     •
-    <a href="https://github.com/AngeloNicolson/VexEngine/issues">Suggest a Feature</a>
+    <a href="https://github.com/AngeloNicolson/WildCore_Engine/issues">Suggest a Feature</a>
   </p>
 </div>
 
@@ -44,7 +44,7 @@ ______________________________________________________________________
 
 ## About the Project
 
-VexEngine is a personal project created to deepen my understanding of
+WildCore_Engine is a personal project created to deepen my understanding of
 real-time graphics and engine architecture. While there are many great
 engines available, building one from the ground up offers insight no tutorial
 alone can provide.
@@ -89,7 +89,7 @@ dependencies installed:
 ### Installation
 
 1. Clone the repository: $$ git clone
-   https://github.com/AngeloNicolson/VexEngine.git $$
+   https://github.com/AngeloNicolson/WildCore_Engine.git $$
 1. A make build system is currently being added to simplify setup.
 
 <p align="right">(<a href="#top">back to top</a>)</p>
@@ -98,7 +98,7 @@ ______________________________________________________________________
 
 ## Usage
 
-At this stage, VexEngine primarily serves as a sandbox for myself to learn
+At this stage, WildCore_Engine primarily serves as a sandbox for myself to learn
 and test renderingi, animation and lighting systems.
 
 For more details on the underlying implementation, I recommend the excellent
@@ -122,7 +122,7 @@ ______________________________________________________________________
 - [ ] Add specular lighting support
 - [ ] Implement alpha blending
 
-See the [open issues](https://github.com/AngeloNicolson/VexEngine/issues) for
+See the [open issues](https://github.com/AngeloNicolson/WildCore_Engine/issues) for
 a full list of planned features and improvements.
 
 <p align="right">(<a href="#top">back to top</a>)</p>
@@ -156,7 +156,7 @@ ______________________________________________________________________
 Connect with me on [![LinkedIn][linkedin-shield]][linkedin-url] or reach out
 via [![email][email-shield]][email-url].
 
-Project Link: [VexEngine](https://github.com/AngeloNicolson/VexEngine)
+Project Link: [WildCore_Engine](https://github.com/AngeloNicolson/WildCore_Engine)
 
 <p align="right">(<a href="#top">back to top</a>)</p>
 
