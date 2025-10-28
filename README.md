@@ -44,24 +44,31 @@ ______________________________________________________________________
 
 ## Branch: ray-tracing-version
 
-**This branch is a learning environment for implementing ray tracing from scratch.**
+**This branch is a minimal CPU-based software renderer for implementing ray tracing and 2D graphics from scratch.**
 
-The Vulkan display infrastructure is fully set up and working:
-- Window creation and event handling
-- Vulkan device, instance, and swap chain
-- Framebuffer presentation loop
-- Command buffer management
+### Current Implementation
 
-**What's ready:** The skeleton for rendering pixels to screen via Vulkan.
+**Core Infrastructure:**
+- Minimal Vulkan setup (window, device, swapchain)
+- CPU framebuffer (800×600 RGBA pixel buffer)
+- Vec3 math utilities (vector operations, dot product)
+- Presenter class (copies CPU framebuffer to GPU for display)
 
-**What you implement:** Ray tracing logic including:
+**What This Enables:**
+- Direct pixel manipulation (`framebuffer.setPixel(x, y, color)`)
+- Software rendering (like DOOM 1993)
+- Ray tracing implementation (CPU-based)
+- 2D game prototyping
+- Classic graphics algorithms (line drawing, flood fill, etc.)
+
+**Next Steps for Ray Tracing:**
 - Ray structure (origin, direction)
-- Camera ray generation
-- Ray-object intersection tests (sphere, plane, triangle)
-- Lighting calculations
-- Pixel color output
+- Camera and view plane setup
+- Ray-sphere intersection
+- Lighting and shading
+- Scene rendering
 
-This branch removes shader-based rasterization to focus purely on CPU-based ray tracing education. The main branch contains the full rasterization-based engine.
+This branch strips away shader-based rasterization to focus on fundamental rendering concepts. Every pixel is yours to control.
 
 ______________________________________________________________________
 

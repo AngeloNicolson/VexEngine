@@ -30,6 +30,7 @@ namespace GameEngine
       VkFramebuffer getFrameBuffer(int index) { return swapChainFramebuffers[index]; }
       VkRenderPass getRenderPass() { return renderPass; }
       VkImageView getImageView(int index) { return swapChainImageViews[index]; }
+      VkImage getImage(int index) { return swapChainImages[index]; }
       size_t imageCount() { return swapChainImages.size(); }
       VkFormat getSwapChainImageFormat() { return swapChainImageFormat; }
       VkExtent2D getSwapChainExtent() { return swapChainExtent; }
