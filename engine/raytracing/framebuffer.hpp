@@ -1,9 +1,9 @@
 #pragma once
 
 #include "vec3.hpp"
+#include <cstdint>
 #include <iostream>
 #include <vector>
-#include <cstdint>
 
 class FrameBuffer
 {
@@ -32,8 +32,23 @@ class FrameBuffer
         return pixels[index];
     };
 
-    int getWidth() const { return WIDTH; }
-    int getHeight() const { return HEIGHT; }
+    int getWidth() const
+    {
+        return WIDTH;
+    }
+    int getHeight() const
+    {
+        return HEIGHT;
+    }
+
+    // Set each pixel to black to clear screen
+    void clear(vec3 color = vec3(0.0f, 0.0f, 0.0f))
+    {
+        for (int i = 0; i < pixels.size(); i++)
+        {
+            pixels[i] = color;
+        }
+    }
 
     // Convert framebuffer to RGBA bytes for Vulkan
     std::vector<uint8_t> getPixelData() const
@@ -49,7 +64,7 @@ class FrameBuffer
             data[i * 4 + 0] = static_cast<uint8_t>(r * 255.0f); // R
             data[i * 4 + 1] = static_cast<uint8_t>(g * 255.0f); // G
             data[i * 4 + 2] = static_cast<uint8_t>(b * 255.0f); // B
-            data[i * 4 + 3] = 255;                               // A (fully opaque)
+            data[i * 4 + 3] = 255;                              // A (fully opaque)
         }
         return data;
     }
