@@ -17,10 +17,10 @@ file(GLOB_RECURSE ENGINE_SOURCES
 )
 
 # Create static library for the engine
-add_library(vexengine STATIC ${ENGINE_SOURCES})
+add_library(wildcore STATIC ${ENGINE_SOURCES})
 
 # Engine include directories
-target_include_directories(vexengine PUBLIC
+target_include_directories(wildcore PUBLIC
   ${Vulkan_INCLUDE_DIRS}
   ${GLFW_INCLUDE_DIRS}
   ${CMAKE_CURRENT_SOURCE_DIR}/engine
@@ -28,7 +28,7 @@ target_include_directories(vexengine PUBLIC
 )
 
 # Engine link libraries
-target_link_libraries(vexengine PUBLIC
+target_link_libraries(wildcore PUBLIC
   ${Vulkan_LIBRARIES}
   ${GLFW_LIBRARIES}
   dl
@@ -43,7 +43,7 @@ target_link_libraries(vexengine PUBLIC
 add_executable(WildCore main.cpp)
 
 # Link against engine
-target_link_libraries(WildCore PRIVATE vexengine)
+target_link_libraries(WildCore PRIVATE wildcore)
 
 # Include directories
 target_include_directories(WildCore PRIVATE
