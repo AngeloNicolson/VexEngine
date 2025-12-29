@@ -49,3 +49,33 @@ target_link_libraries(WildCore PRIVATE wildcore)
 target_include_directories(WildCore PRIVATE
   ${CMAKE_CURRENT_SOURCE_DIR}
 )
+
+# =====================================
+# ======== Shader Compilation =========
+#======================================
+find_program(GLSLC glslc REQUIRED)
+
+set(SHADER_OUTPUT_DIR "${CMAKE_BINARY_DIR}/shaders")
+file(MAKE_DIRECTORY ${SHADER_OUTPUT_DIR})
+
+file(GLOB SHADER_SOURCES
+    "shaders/*.vert"
+    "shaders/*.frag"
+)
+
+foreach(SHADER ${SHADER_SOURCES})
+    get_filename_component(SHADER_NAME ${SHADER} NAME)
+    set(SPIRV_OUTPUT "${SHADER_OUTPUT_DIR}/${SHADER_NAME}.spv")
+
+    add_custom_command(
+      OUTPUT ${SPIRV_OUTPUT}
+      COMMAND ${GLSLC} ${SHADER} -o ${SPIRV_OUTPUT}
+      DEPENDS ${SHADER}
+      COMMENT "Compiling ${SHADER_NAME}"
+    )
+
+    list(APPEND SPIRV_FILES ${SPIRV_OUTPUT})
+  endforeach()
+
+  add_custom_target(shaders DEPENDS ${SPIRV_FILES})
+  add_dependencies(WildCore shaders)
