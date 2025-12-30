@@ -5,10 +5,8 @@
 // std
 #include <stdexcept>
 
-namespace GameEngine
+namespace GameEngine::Platform
 {
-  namespace Platform
-  {
     VulkanWindow::VulkanWindow(int w, int h, std::string name) : width{w}, height{h}, windowName{name} { initWindow(); }
 
     VulkanWindow::~VulkanWindow()
@@ -54,5 +52,4 @@ namespace GameEngine
       glfwPollEvents();
     }
 
-  } // namespace Platform
-} // namespace GameEngine
+} // namespace GameEngine::Platform

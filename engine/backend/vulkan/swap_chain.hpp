@@ -9,9 +9,7 @@
 #include <memory>
 #include <vector>
 
-namespace GameEngine
-{
-namespace Graphics
+namespace GameEngine::Graphics
 {
 
 /**
@@ -214,5 +212,4 @@ class SwapChain
     std::vector<uint32_t> frameToImageIndex;     ///< Maps frames to image indices
 };
 
-} // namespace Graphics
-} // namespace GameEngine
+} // namespace GameEngine::Graphics

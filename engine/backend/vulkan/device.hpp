@@ -4,9 +4,7 @@
 
 #include <vector>
 
-namespace GameEngine
-{
-namespace Graphics
+namespace GameEngine::Graphics
 {
 
 /**
@@ -187,5 +185,4 @@ class VulkanDevice
     const std::vector<const char*> deviceExtensions = {VK_KHR_SWAPCHAIN_EXTENSION_NAME};
 };
 
-} // namespace Graphics
-} // namespace GameEngine
+} // namespace GameEngine::Graphics

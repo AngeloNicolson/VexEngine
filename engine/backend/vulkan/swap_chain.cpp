@@ -9,9 +9,7 @@
 #include <stdexcept>
 #include <algorithm>
 
-namespace GameEngine
-{
-namespace Graphics
+namespace GameEngine::Graphics
 {
 
 SwapChain::SwapChain(VulkanDevice &deviceRef, VkExtent2D extent)
@@ -543,6 +541,4 @@ void SwapChain::waitForFences()
                     inFlightFences.data(), VK_TRUE, UINT64_MAX);
 }
 
-} // namespace Graphics
-
-} // namespace GameEngine
+} // namespace GameEngine::Graphics

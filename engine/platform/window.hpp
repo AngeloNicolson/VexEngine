@@ -7,10 +7,8 @@
 #include <vulkan/vulkan.h>
 #include <string>
 
-namespace GameEngine
+namespace GameEngine::Platform
 {
-  namespace Platform
-  {
     /**
      * @brief Represents a native application window.
      *        Handles creation and lifetime of a GLFW window for use with Vulkan.
@@ -98,5 +96,4 @@ namespace GameEngine
 
       std::string windowName;
     };
-  } // namespace Platform
-} // namespace GameEngine
+} // namespace GameEngine::Platform

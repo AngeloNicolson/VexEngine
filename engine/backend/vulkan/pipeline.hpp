@@ -38,6 +38,15 @@ class Pipeline
     Pipeline(const Pipeline&) = delete;
     Pipeline& operator=(const Pipeline&) = delete;
 
+    /**
+     * @brief Binds the pipeline to a command buffer.
+     * @param commandBuffer The command buffer to bind to.
+     */
+    void bind(VkCommandBuffer commandBuffer);
+
+    VkPipeline getPipeline() const { return graphicsPipeline; }
+    VkPipelineLayout getLayout() const { return pipelineLayout; }
+
   private:
     VulkanDevice& device;                ///< Reference to the Vulkan device
     VkPipeline graphicsPipeline;         ///< Handle to the Vulkan graphics pipeline
