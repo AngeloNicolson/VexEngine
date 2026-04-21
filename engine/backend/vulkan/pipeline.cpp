@@ -62,6 +62,18 @@ void Pipeline::bind(VkCommandBuffer commandBuffer)
     vkCmdBindPipeline(commandBuffer, VK_PIPELINE_BIND_POINT_GRAPHICS, graphicsPipeline);
 }
 
+void Pipeline::pushMVP(VkCommandBuffer commandBuffer, const glm::mat4& mvp)
+{
+    vkCmdPushConstants(
+        commandBuffer,
+        pipelineLayout,
+        VK_SHADER_STAGE_VERTEX_BIT,
+        0,                          // offset
+        sizeof(glm::mat4),          // size (64 bytes)
+        &mvp                        // data
+    );
+}
+
 void Pipeline::createPipeline(VkRenderPass renderPass, const std::string& shaderPath)
 {
     // Load shader bytecode
@@ -120,8 +132,8 @@ void Pipeline::createPipeline(VkRenderPass renderPass, const std::string& shader
     rasterizer.rasterizerDiscardEnable = VK_FALSE;
     rasterizer.polygonMode = VK_POLYGON_MODE_FILL;
     rasterizer.lineWidth = 1.0f;
-    rasterizer.cullMode = VK_CULL_MODE_BACK_BIT;
-    rasterizer.frontFace = VK_FRONT_FACE_CLOCKWISE;
+    rasterizer.cullMode = VK_CULL_MODE_NONE;  // Disable culling for now
+    rasterizer.frontFace = VK_FRONT_FACE_COUNTER_CLOCKWISE;
     rasterizer.depthBiasEnable = VK_FALSE;
 
     // Multisampling - anti-aliasing (disabled for now)
@@ -162,11 +174,18 @@ void Pipeline::createPipeline(VkRenderPass renderPass, const std::string& shader
     dynamicState.dynamicStateCount = static_cast<uint32_t>(dynamicStates.size());
     dynamicState.pDynamicStates = dynamicStates.data();
 
-    // Pipeline layout - for uniforms/push constants (empty for now)
+    // Push constant range for MVP matrix (64 bytes = mat4)
+    VkPushConstantRange pushConstantRange{};
+    pushConstantRange.stageFlags = VK_SHADER_STAGE_VERTEX_BIT;
+    pushConstantRange.offset = 0;
+    pushConstantRange.size = sizeof(float) * 16; // mat4 = 16 floats = 64 bytes
+
+    // Pipeline layout - with push constants for MVP
     VkPipelineLayoutCreateInfo pipelineLayoutInfo{};
     pipelineLayoutInfo.sType = VK_STRUCTURE_TYPE_PIPELINE_LAYOUT_CREATE_INFO;
     pipelineLayoutInfo.setLayoutCount = 0;
-    pipelineLayoutInfo.pushConstantRangeCount = 0;
+    pipelineLayoutInfo.pushConstantRangeCount = 1;
+    pipelineLayoutInfo.pPushConstantRanges = &pushConstantRange;
 
     if (vkCreatePipelineLayout(device.device(), &pipelineLayoutInfo, nullptr, &pipelineLayout) != VK_SUCCESS)
     {

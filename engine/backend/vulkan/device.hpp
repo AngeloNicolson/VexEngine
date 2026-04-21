@@ -66,6 +66,12 @@ class VulkanDevice
     /// @brief Gets the logical device handle.
     VkDevice device() { return device_; }
 
+    /// @brief Gets the Vulkan instance handle.
+    VkInstance getInstance() { return instance; }
+
+    /// @brief Gets the physical device handle.
+    VkPhysicalDevice getPhysicalDevice() { return physicalDevice; }
+
     /// @brief Gets the window surface handle.
     VkSurfaceKHR surface() { return surface_; }
 

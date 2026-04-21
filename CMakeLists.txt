@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.10)
-project(WildCore_Engine)
+project(Kondor_Engine)
 
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -9,6 +9,30 @@ find_package(Vulkan REQUIRED)
 find_package(PkgConfig REQUIRED)
 pkg_search_module(GLFW REQUIRED glfw3)
 
+# ===== IMGUI =====
+set(IMGUI_DIR ${CMAKE_CURRENT_SOURCE_DIR}/third_party/imgui)
+set(IMGUI_SOURCES
+  ${IMGUI_DIR}/imgui.cpp
+  ${IMGUI_DIR}/imgui_draw.cpp
+  ${IMGUI_DIR}/imgui_tables.cpp
+  ${IMGUI_DIR}/imgui_widgets.cpp
+  ${IMGUI_DIR}/imgui_demo.cpp
+  ${IMGUI_DIR}/backends/imgui_impl_glfw.cpp
+  ${IMGUI_DIR}/backends/imgui_impl_vulkan.cpp
+)
+
+add_library(imgui STATIC ${IMGUI_SOURCES})
+target_include_directories(imgui PUBLIC
+  ${IMGUI_DIR}
+  ${IMGUI_DIR}/backends
+  ${Vulkan_INCLUDE_DIRS}
+  ${GLFW_INCLUDE_DIRS}
+)
+target_link_libraries(imgui PUBLIC
+  ${Vulkan_LIBRARIES}
+  ${GLFW_LIBRARIES}
+)
+
 # ===== ENGINE LIBRARY =====
 # Collect all engine source files
 file(GLOB_RECURSE ENGINE_SOURCES 
@@ -17,20 +41,23 @@ file(GLOB_RECURSE ENGINE_SOURCES
 )
 
 # Create static library for the engine
-add_library(wildcore STATIC ${ENGINE_SOURCES})
+add_library(kondor STATIC ${ENGINE_SOURCES})
 
 # Engine include directories
-target_include_directories(wildcore PUBLIC
+target_include_directories(kondor PUBLIC
   ${Vulkan_INCLUDE_DIRS}
   ${GLFW_INCLUDE_DIRS}
+  ${IMGUI_DIR}
+  ${IMGUI_DIR}/backends
   ${CMAKE_CURRENT_SOURCE_DIR}/engine
   ${CMAKE_CURRENT_SOURCE_DIR}  # For accessing engine from game
 )
 
 # Engine link libraries
-target_link_libraries(wildcore PUBLIC
+target_link_libraries(kondor PUBLIC
   ${Vulkan_LIBRARIES}
   ${GLFW_LIBRARIES}
+  imgui
   dl
   pthread
   X11
@@ -40,13 +67,13 @@ target_link_libraries(wildcore PUBLIC
 )
 
 # ===== MAIN EXECUTABLE =====
-add_executable(WildCore main.cpp)
+add_executable(Kondor main.cpp)
 
 # Link against engine
-target_link_libraries(WildCore PRIVATE wildcore)
+target_link_libraries(Kondor PRIVATE kondor)
 
 # Include directories
-target_include_directories(WildCore PRIVATE
+target_include_directories(Kondor PRIVATE
   ${CMAKE_CURRENT_SOURCE_DIR}
 )
 
@@ -78,4 +105,4 @@ foreach(SHADER ${SHADER_SOURCES})
   endforeach()
 
   add_custom_target(shaders DEPENDS ${SPIRV_FILES})
-  add_dependencies(WildCore shaders)
+  add_dependencies(Kondor shaders)

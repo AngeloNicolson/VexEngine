@@ -1,6 +1,7 @@
 #pragma once
 
 #include "device.hpp"
+#include <glm/glm.hpp>
 #include <string>
 #include <vector>
 #include <vulkan/vulkan.h>
@@ -43,6 +44,13 @@ class Pipeline
      * @param commandBuffer The command buffer to bind to.
      */
     void bind(VkCommandBuffer commandBuffer);
+
+    /**
+     * @brief Pushes MVP matrix to the shader via push constants.
+     * @param commandBuffer Active command buffer.
+     * @param mvp Model-View-Projection matrix.
+     */
+    void pushMVP(VkCommandBuffer commandBuffer, const glm::mat4& mvp);
 
     VkPipeline getPipeline() const { return graphicsPipeline; }
     VkPipelineLayout getLayout() const { return pipelineLayout; }

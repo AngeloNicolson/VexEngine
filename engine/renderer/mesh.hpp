@@ -45,9 +45,11 @@ class Mesh
      */
     ~Mesh();
 
-    // No copying - GPU resources can't be shared
+    // No copying or moving - GPU resources bound to device reference
     Mesh(const Mesh&) = delete;
     Mesh& operator=(const Mesh&) = delete;
+    Mesh(Mesh&&) = delete;
+    Mesh& operator=(Mesh&&) = delete;
 
     /**
      * @brief Sets all vertex positions (replaces existing).

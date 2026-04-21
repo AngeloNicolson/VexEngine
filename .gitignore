@@ -30,6 +30,8 @@ Thumbs.db
 config.ini
 secrets.json
 .claude
+.codex
+imgui.ini
 
 # Ignore dependencies (use specific files or directories based on your project setup)
 /vendor/
@@ -37,6 +39,7 @@ secrets.json
 
 # Ignore project-specific directories
 MISC/BOOKS/
+concept_practice/ 
 
 .aider*
 universe/

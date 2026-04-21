@@ -76,9 +76,9 @@ void Graphics::VulkanDevice::createInstance() {
   // Instantiating the Vulkan instance
   VkApplicationInfo appInfo = {};
   appInfo.sType = VK_STRUCTURE_TYPE_APPLICATION_INFO;
-  appInfo.pApplicationName = "WildCore Engine";
+  appInfo.pApplicationName = "Kondor Engine";
   appInfo.applicationVersion = VK_MAKE_VERSION(0, 1, 0);
-  appInfo.pEngineName = "WildCore";
+  appInfo.pEngineName = "Kondor";
   appInfo.engineVersion = VK_MAKE_VERSION(0, 1, 0);
   appInfo.apiVersion = VK_API_VERSION_1_0;
 
