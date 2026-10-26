@@ -1,0 +1,5 @@
+# clangd reads the Debug preset's database: cmake --preset Debug
+CompileFlags:
+  CompilationDatabase: build/Debug
+Diagnostics:
+  UnusedIncludes: Strict
