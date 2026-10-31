@@ -1,0 +1,245 @@
+# DOD ECS Mech Engine Project Layout
+
+Target shape for Kondor as a data-oriented ECS engine supporting a mech game.
+The layout keeps engine systems reusable while putting mech-specific simulation,
+weapons, damage, and missions in the game layer.
+
+```text
+engine/
+  core/
+    assert.hpp
+    types.hpp
+    time.hpp
+    memory/
+      arena.hpp
+      freelist.hpp
+      scratch.hpp
+    containers/
+      dense_array.hpp
+      sparse_set.hpp
+      handle_pool.hpp
+    math/
+      vec.hpp
+      quat.hpp
+      mat.hpp
+      bounds.hpp
+
+  ecs/
+    entity.hpp
+    entity_registry.hpp
+    component_pool.hpp
+    system_scheduler.hpp
+    command_buffer.hpp
+    query.hpp
+    transform/
+      transform_components.hpp
+      transform_system.hpp
+      hierarchy_system.hpp
+
+  frame/
+    frame_context.hpp
+    frame_graph.hpp
+    job_system.hpp
+    profiler.hpp
+
+  platform/
+    window.hpp
+    input_device.hpp
+    filesystem.hpp
+
+  input/
+    input_state.hpp
+    action_map.hpp
+    player_intent.hpp
+
+  assets/
+    asset_id.hpp
+    asset_database.hpp
+    import_pipeline.hpp
+    runtime_cache.hpp
+    mesh_asset.hpp
+    material_asset.hpp
+    texture_asset.hpp
+    animation_asset.hpp
+      mech_blueprint_asset.hpp
+      mech_part_asset.hpp
+      planet_biome_asset.hpp
+      planet_rule_asset.hpp
+
+  renderer/
+    camera.hpp
+    render_world.hpp
+    render_item.hpp
+    visibility_system.hpp
+    material_system.hpp
+    debug_draw.hpp
+
+  physics/
+    physics_world.hpp
+    collider_components.hpp
+    rigid_body_components.hpp
+    broadphase_system.hpp
+    contact_system.hpp
+
+  animation/
+    skeleton.hpp
+    pose.hpp
+    animation_graph.hpp
+    animation_system.hpp
+
+  audio/
+    audio_world.hpp
+    sound_asset.hpp
+    sound_emitter_components.hpp
+
+  ui/
+    imgui_layer.hpp
+    debug_panels.hpp
+
+  backend/
+    vulkan/
+      device.hpp
+      swap_chain.hpp
+      pipeline.hpp
+      gpu_buffer.hpp
+      gpu_image.hpp
+      descriptor_cache.hpp
+
+games/
+  kondor/
+    main.cpp
+    app/
+      kondor_app.hpp
+      game_loop.hpp
+      game_mode.hpp
+      save_game.hpp
+
+    simulation/
+      mech/
+        mech_components.hpp
+        mech_part_components.hpp
+        hardpoint_components.hpp
+        mech_assembly_system.hpp
+        loadout_validation_system.hpp
+        part_attachment_system.hpp
+        locomotion_system.hpp
+        torso_aim_system.hpp
+        heat_system.hpp
+        power_system.hpp
+        stability_system.hpp
+      combat/
+        weapon_components.hpp
+        weapon_fire_system.hpp
+        projectile_system.hpp
+        damage_system.hpp
+        armor_system.hpp
+      ai/
+        goal_components.hpp
+        goal_planner_system.hpp
+        perception_system.hpp
+        squad_system.hpp
+      mission/
+        objective_components.hpp
+        objective_system.hpp
+        spawn_system.hpp
+        extraction_system.hpp
+      world/
+        planet_components.hpp
+        planet_generation_system.hpp
+        planet_streaming_system.hpp
+        terrain_patch_system.hpp
+        biome_system.hpp
+        resource_deposit_system.hpp
+        weather_system.hpp
+        faction_system.hpp
+        sensor_system.hpp
+
+    presentation/
+      mech_camera_system.hpp
+      hud_system.hpp
+      cockpit_view_system.hpp
+      effects_system.hpp
+      audio_feedback_system.hpp
+
+    data/
+      mechs/
+        chassis/
+        legs/
+        torsos/
+        arms/
+        cockpits/
+        reactors/
+        heat_sinks/
+        hardpoints/
+      weapons/
+      armor/
+      planets/
+        biomes/
+        generation_rules/
+        resource_tables/
+        weather_profiles/
+      missions/
+      factions/
+      materials/
+
+    shaders/
+    assets/
+      source/
+      runtime/
+    docs/
+
+tools/
+  asset_compiler/
+  mech_blueprint_editor/
+  data_validator/
+  shader_compiler/
+
+tests/
+  engine/
+    ecs/
+    math/
+    assets/
+    renderer/
+  games/
+    kondor/
+      mech/
+      combat/
+      ai/
+      planet/
+```
+
+## Ownership Rules
+
+- `engine/ecs` owns generic entity/component storage and scheduling only.
+- `engine/renderer`, `engine/physics`, `engine/audio`, and `engine/animation`
+  own reusable runtime systems, not mech game rules.
+- `games/kondor/simulation` owns game-specific data and systems.
+- Mech parts are data, not classes. A mech is an entity plus component rows:
+  chassis, legs, torso, arms, cockpit, reactor, hardpoints, armor, heat, power,
+  stability, and weapons.
+- Modular mech assembly lives in the game layer. The engine only provides entity
+  storage, transforms, assets, physics, animation, and rendering.
+- Procedural planet generation lives in `games/kondor/simulation/world` because
+  biome rules, resources, weather, factions, mission placement, and traversal
+  are game-specific.
+- AI goals live in `games/kondor/simulation/ai` because goal selection depends
+  on mech game rules, mission objectives, factions, and combat state.
+- Cross-system references use handles or entity IDs, not raw object pointers.
+- Backend-specific graphics types stay under `engine/backend/vulkan`.
+
+## Hot Data Direction
+
+- Transform, render, physics, projectile, damage, heat, and AI perception systems
+  should store packed arrays and update in batches.
+- Planet generation should output chunk/patch data into packed runtime arrays:
+  height, biome ID, material ID, resource deposits, weather zone, spawn tags, and
+  navigation cost.
+- Planet streaming should operate on stable patch handles so terrain, resources,
+  AI, missions, and render data can load/unload independently.
+- Modular mech assembly should compile loadouts into compact runtime rows:
+  part IDs, hardpoint bindings, mass, power draw, heat capacity, armor coverage,
+  animation sockets, and render attachments.
+- Authoring data under `games/kondor/data` should compile into runtime assets
+  under `games/kondor/assets/runtime`.
+- The frame loop should pass explicit frame context, input intent, and command
+  buffers between systems instead of letting systems reach into global state.

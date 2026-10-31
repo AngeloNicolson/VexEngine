@@ -1,0 +1,193 @@
+# DEUS VULT — Act Three
+### "The Walls"
+*The Siege of Jerusalem — June to July 15, 1099*
+
+---
+
+## Overview
+
+Jerusalem.
+
+The crusaders have been marching for three years. What arrives at the walls of the holy city is not the army that left Normandy — it is what that army was refined into. Smaller. Harder. Stripped of everything that was not conviction.
+
+The city is visible from the first high ground south of the hills and the column stops when it comes into view. Grown men weep. Knights who have not prayed since childhood drop to their knees in the road.
+
+Aldric does not weep. He looks at the walls and calculates. He counts the towers. He marks the gate positions. He notes where the stone is oldest and where it has been repaired.
+
+He has been waiting three years for these walls. He intends to go through them.
+
+This act is the game's longest gauntlet — the siege, the assault, the breach. The Fallen are fully visible here, wearing the faces of Fatimid commanders who don't bleed right and don't age and give orders in voices that make animals go quiet. The stakes are clear to everyone now. To the crusaders because they can feel it. To Aldric because he knows exactly what is behind those walls.
+
+---
+
+## Story Beats
+
+### The Approach
+
+The march to Jerusalem is quiet in a way the earlier march was not. The men have run out of things to say. What remains is purpose.
+
+Yusuf rides at the front as guide. He grew up hearing about Jerusalem — what it meant in the faith he left, what it means in the faith he found. He does not share what he is thinking. His face is enough.
+
+Brother Tomas has finished translating the rubbings from Antioch's tunnels. He tells Aldric at camp the night before they reach the walls — quietly, the way you tell someone something that cannot be untold.
+
+The carvings describe Hariel. The cave. The 7th century. The shape of what was built and why. What was removed. What the removal cost.
+
+Aldric listens to all of it. He does not interrupt. When Tomas finishes he sits with it for a while.
+
+*"The men on those walls,"* he says finally. *"They don't know."*
+
+*"None of them know,"* Tomas says. *"They were born into it."*
+
+Aldric nods. *"Then I'm going through them. Not at them."*
+
+He means it. It does not slow his sword. But it shapes what he carries when he swings it.
+
+---
+
+### The Walls — First Assessment
+
+The camera traces the full scope of Jerusalem's walls in a slow pan — the height, the towers, the Fatimid garrison visible on the battlements. The crusader army is a fraction of what it was and the walls are not.
+
+The engineers assess. The only viable assault point is the northern wall where the ground rises slightly toward the ramparts. Siege towers must be built. It will take weeks.
+
+Weeks Aldric does not have. He starts working.
+
+---
+
+### Siege Tower Construction and Scaling — Puzzle Section One
+
+**Puzzle:** The siege towers require specific materials — timber from the surrounding area (sparse, requiring range to find), iron fittings salvaged from an abandoned caravanserai, rope in sufficient length. A resource-routing puzzle across the approaches to the city. Each resource is guarded or obstructed.
+
+Once built, the towers must be moved into position — multi-stage traversal across broken ground under arrow fire, pushing the towers through obstacles, keeping the cover shields in position.
+
+Scaling the tower during the assault is a vertical combat section — fighting up through multiple platforms while defenders try to push the tower away from the wall.
+
+---
+
+### The Greek Fire Emplacements — Puzzle Section Two
+
+The Fatimid garrison has Greek fire — naphtha-based incendiary weapons deployed from the wall towers, burning anything within range including the siege towers.
+
+Aldric leads a small force in a night action to sabotage the supply system.
+
+**Puzzle:** The Greek fire emplacements are fed by a network of clay pipes running from central cisterns within the wall towers. The cisterns are accessible via a drainage tunnel beneath the eastern wall section. Inside, a valve and pressure system controls the flow. Redirect the flow back into the cisterns rather than out to the weapons — done correctly, the pressure buildup will rupture the cisterns during the morning assault, disabling the weapons without triggering them early. Done incorrectly, it triggers them immediately.
+
+Yusuf knows the pipe layout. He grew up in a city built on similar engineering. He guides. Aldric turns the valves.
+
+---
+
+### The Commanders on the Wall
+
+Throughout the siege, Aldric observes the Fatimid commanders on the battlements.
+
+Most are men. Some are not.
+
+The ones that are not stand too still in the chaos of a bombardment. They look at the crusader positions with the patience of something that has watched armies come and go for centuries. They don't flinch when soldiers die around them. They give orders in Arabic that even Yusuf struggles to follow — an older dialect, something archaic.
+
+Brother Tomas identifies one of them by description from the chronicles. A figure who appears in accounts of the siege of Jerusalem by the Fatimids forty years earlier. Identical. Exact.
+
+The Fallen are holding the city personally. They know what is coming. They are here to see it fail.
+
+---
+
+### The Gates — Puzzle Section Three
+
+The assault begins July 14, 1099. The towers reach the walls. The fighting on the battlements is the game's longest sustained combat sequence — wave after wave of defenders, environmental hazards, sections where Aldric has to hold a position while the engineers work below.
+
+But the true breach requires the gates.
+
+**Puzzle:** The main gates of Jerusalem are sealed with ancient locks — not Fatimid construction, not Byzantine, something older that the Fatimids inherited and never replaced because it worked. Multiple levers distributed across the gatehouse, each controlling a different bolt in the mechanism, must be thrown in the correct sequence while the garrison is fighting to prevent it.
+
+The sequence is discoverable from the gatehouse architecture itself — the wear patterns on the levers, the order the bolts were designed to disengage based on the physics of the lock mechanism. Yusuf sees it. He talks Aldric through it while Aldric holds the gatehouse against counterattack.
+
+The gates open.
+
+---
+
+### The Breach — July 15, 1099
+
+The crusaders pour through.
+
+The fighting in the streets of Jerusalem is the act's final gauntlet — not waves of enemies but a sustained push through the city, district by district, toward the objective. The Fallen-commanded units are the hardest — coordinated in ways human forces under this kind of pressure shouldn't be, fighting with the calm of men who are not afraid to die because they are not the ones doing the dying.
+
+Aldric is through them. He is always through them. The city is falling around him and he is already looking for the entrance to the tunnels Iftikhar told him about.
+
+---
+
+## Boss — THE MARID
+### *"Al-Bahr — The Storm That Commands"*
+
+**Lore:**
+The Marid are the oldest and most powerful of the jinn — beings of water and storm and vast age, proud to the point of arrogance, bound to nothing willingly. This one has been bound to the Fallen's service for longer than the city has had its current name. It commands the wall garrison not through fear but through something older — a pressure in the air around it that makes men feel small and cooperative.
+
+In Islamic tradition the Marid is almost impossible to bind. Whatever the Fallen did to bind Al-Bahr, it has made it furious in a contained way that has been building for centuries. It is not loyal to the Fallen. It is imprisoned by them. But its prison is Jerusalem's defence and so it defends.
+
+**The Location:**
+Al-Bahr commands from the Tower of David — the citadel at the Jaffa Gate. The highest point in the city. The storm that has been gathering over Jerusalem for the last three days of the siege is its doing — pressure building with nowhere to go.
+
+**The Reveal:**
+Iftikhar ad-Dawla is not the act's boss. He is the key. Aldric finds him mid-negotiation for his own safe passage — the Fatimid governor, trying to cut a deal with Godfrey of Bouillon's men while the city falls around him.
+
+Up close he is wrong in the way the Fallen are wrong — too still, too old behind the eyes. He knows where Elise is. He knows what is in the tunnels. He is one of the lesser Fallen, not a jinn but something that used to be an angel and chose to stay when it should have left.
+
+He tells Aldric where Elise is. Not from mercy — Hariel told him to. They want Aldric in the tunnels. They think they are ready for him.
+
+Then Aldric goes up the Tower of David, because Al-Bahr is at the top and Al-Bahr controls the garrison that is still fighting and the city cannot fully fall while the garrison still has something commanding them.
+
+Al-Bahr is waiting. It has known he was coming since the walls were breached. It is not afraid. It is curious — in the way the very old and very powerful are curious about things that surprise them.
+
+**The Fight:**
+The top of the Tower of David. Open sky. The storm Al-Bahr has been building breaks.
+
+Phase one: Al-Bahr in partially human form — twenty feet, water-dark skin, moving with the fluid unpredictability of something that does not have a spine. Lightning from the storm above at its direction. Rain making the stone treacherous. It fights with contempt — massive, sweeping attacks designed to end the fight quickly.
+
+Phase two: Aldric survives the contempt. Al-Bahr stops holding back. The storm presses down, wind at force, rain horizontal. Its form becomes less human — more water, more storm, the edges of it blurring into the weather. Attacks come from multiple directions including from above.
+
+Phase three: Al-Bahr is weakened enough that the binding the Fallen put on it starts to crack. It is not following their orders anymore — it is fighting for itself, and something in the fury of it is almost respect. This is the phase where it fights hardest because it is fighting freely for the first time in centuries.
+
+Aldric hits it with a full Conviction strike and the binding shatters. Al-Bahr unmakes into weather — rain and wind and then nothing. The storm breaks. The sky over Jerusalem clears.
+
+Below, the garrison's coordination collapses. The city falls within the hour.
+
+**The Quiet After:**
+Aldric stands on top of the tower in the sudden silence. The city is taken below him. He can see the Church of the Holy Sepulchre. He can see the Temple Mount.
+
+He goes down. He has somewhere to be.
+
+---
+
+## Puzzles Summary — Act Three
+
+| Puzzle | Location | Mechanic |
+|--------|----------|----------|
+| Siege Tower Build | Approaches to Jerusalem | Resource routing under threat |
+| Greek Fire Sabotage | Eastern wall drainage tunnel | Valve/pressure system, pipe rerouting |
+| Gate Mechanism | Jerusalem gatehouse | Multi-lever sequence under combat pressure |
+| Tower of David Access | Citadel approach | Traversal puzzle through collapsing sections |
+
+---
+
+## Companions — Status at End of Act Three
+
+- **Brother Tomas** — has everything he needs to understand what is in the tunnels. He is afraid. He is going down anyway.
+- **Yusuf** — the city of his grandfather's faith has fallen to the faith his grandfather found. He stands in the street when the fighting stops and is very still for a long time. Then he follows Aldric.
+
+---
+
+## Transition to Act Four
+
+The city is taken but not done.
+
+Aldric finds the entrance to the tunnels — exactly where Iftikhar described. A sealed door beneath the Temple Mount, older than anything above it, carved with the same script that was pressed into his door in Normandy.
+
+Brother Tomas looks at the seals. *"I know what these are,"* he says. *"I know how to open them."*
+
+*"How long?"*
+
+*"Depends what's inside them."*
+
+Aldric puts his hand on the door. The stone is warm.
+
+They go down.
+
+---

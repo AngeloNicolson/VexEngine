@@ -43,3 +43,6 @@ concept_practice/
 
 .aider*
 universe/
+
+# clangd compile database (symlink into build/<preset>)
+compile_commands.json

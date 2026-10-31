@@ -1,0 +1,298 @@
+# DEUS VULT — Game Treatment
+### "God Wills It"
+
+---
+
+## Logline
+
+A Norman knight's wife is taken by agents of Hell itself and carried to the heart of Jerusalem. He will march through every army, every siege, and every gate the Fallen put between them — because no power in Heaven or on earth takes what belongs to a man of God and lives.
+
+---
+
+## Tone & Reference
+
+**God of War (2005)** — one man, unstoppable, burning, righteous.
+**Dante's Inferno (2010)** — love as the engine that drives a man through hell.
+**Gladiator** — honor and passion, a man who cannot be broken because he has already decided what he is.
+**The Passion of the Christ** — faith that costs everything and costs it without flinching.
+
+This is not a game about the crusade. The crusade is the road.
+
+Aldric is not a soldier following orders. He is a husband, a knight, and a man of God — and someone has made the catastrophic mistake of taking his wife. The fact that God put Jerusalem at the end of the same road is not coincidence. It is confirmation.
+
+He does not question it. He loads the road.
+
+---
+
+## The World
+
+**1096 AD. Christendom answers the call.**
+
+Pope Urban II has declared crusade. The Holy Sepulchre is in Seljuk hands. Pilgrims are being slaughtered. The call goes out across Normandy, France, the whole Christian world.
+
+This world believes. Completely. There are no atheists in this story. Every man wakes up knowing God is real, Heaven is real, Hell is real — and acts accordingly. Aldric's faith is not a character trait. It is the air he breathes.
+
+**The Fallen are real.**
+
+Not metaphor. Not madness. Angels who chose the world over obedience, who have embedded themselves in the flesh and politics of the East for centuries. They do not age. They do not tire. They have been holding Jerusalem closed against Heaven's light since before the city had its current name — not because they want it, but because they know what it means if Christ's people hold it.
+
+**Islam is their masterwork.**
+
+In the 7th century, one of the Fallen — **HARIEL** — walked into a cave outside Mecca and whispered into the ear of a man in the dark. Not lies. Truths. Abraham. Moses. The prophets — all real, all honoured. A faith built on the bones of the Old Testament, genuine enough to spread across the known world in a single century.
+
+With one surgical removal: the Christ. The bridge. The sacrifice. The grace.
+
+A faith of law without forgiveness. Obedience without redemption. A wall of sincere believers, none of them knowing what they were built to defend.
+
+The ordinary soldiers on those walls are not the enemy. They are the deceived. Aldric understands this. It does not slow his sword — they are still between him and Elise — but he does not hate them. He hates what was done to them.
+
+Hariel he hates. That hatred is clean and righteous and he intends to spend it completely.
+
+---
+
+## The Protagonist — ALDRIC OF COUTANCES
+
+**Age:** 28. Norman. Built like a siege engine. Scarred from border raids. The kind of man who fills a doorframe and makes horses calm just by being near them.
+
+He is not eloquent. He does not give speeches. He communicates in actions and in silences and in the particular quality of stillness a dangerous man has when he has made a decision and is simply executing it.
+
+He is deeply, structurally faithful. Not the faith of a man who has never been tested — the faith of a man who has been tested and found it held. He prays before battle. He means it. When he kneels it is not performance. It is a man reporting to his commanding officer.
+
+He married **ELISE** three weeks before the cross-bearer rode into his village.
+
+He will take the cross. He will march to Jerusalem. He will bring her home.
+
+In that order. On the same road. Because God made it so.
+
+---
+
+## ELISE
+
+She is not fragile. She is not a prize. She is his.
+
+She runs his estate with quiet authority. She can read — Latin, even. She laughs easily and argues hard and she chose Aldric not because she was told to but because she recognized something in him that she trusted completely.
+
+**The night before** he tells her about the crusade, he cannot sleep. He lies in the dark listening to her breathe. He tells her by candlelight — about Jerusalem, about the Pope's words, about what a man owes God. He does not look at her while he speaks.
+
+She takes his face in her hands and makes him look at her. She does not weep. He will think about that for three years.
+
+**The morning he leaves**, she arms him herself. Her hands move over his armor with practiced calm — pauldron buckled, side strap checked twice, palm pressed flat against his chest a moment longer than is practical.
+
+He says: *"You could ask me to stay."*
+
+She says: *"When God has called you — who am I to refuse Him His champion."*
+
+She steps back. She looks at him the way you look at something you are memorizing.
+
+What he does not know is that she has sewn a piece of her wedding veil into the lining of his gambeson, over his heart.
+
+He does not know this until Antioch. Until he is pulling arrows out of the padding by firelight and it falls into his hand. He sits down in the dirt. He cannot stand for a long time.
+
+---
+
+## The Inciting Wound
+
+Six weeks after Aldric departs, agents arrive at the estate in the night.
+
+Not soldiers. Not raiders. Something quieter. They know his name. They know her name. They leave a message pressed into the wood of the door in a script the steward cannot read.
+
+When Brother Tomas reads it he goes very still.
+
+*She is alive. She is in Jerusalem. Come and get her.*
+
+It is a taunt. The Fallen know he is coming — the crusade was already moving. They are not afraid of armies. They have broken armies for centuries. But a man coming for his wife is a different kind of fire, and Hariel wants to look at it up close. He wants to see what a man of God does when God's road and his heart's road are the same road.
+
+He is going to find out.
+
+---
+
+## Structure
+
+The game is a gauntlet. Each act is a region. Each region ends with a Fallen-backed commander — a boss — who stands between Aldric and Jerusalem. He does not detour. He does not negotiate. He goes through.
+
+---
+
+### ACT ONE — THE MARCH (Normandy to Antioch)
+
+The game opens mid-march. Aldric has been walking for months. We learn his situation through motion — the way he fights, the way he prays, the letter he reads again at camp by firelight. He did not tell the other crusaders why he really needs to reach Jerusalem. He does not need to. His reputation moves ahead of him like weather.
+
+**Companions:**
+- **RENAUD** — his oldest friend. Broad laugh, soft heart, joined because Aldric joined. He will not make it to Jerusalem. His death at Antioch — fever and dysentery, hands in Aldric's — is the game's first real gut punch.
+- **BROTHER TOMAS** — a monk who is absolutely not a fighter and is absolutely going to fight. Dry, sardonic, deeply faithful. He carries the knowledge of what the Fallen are and what was done with Islam. He is the only man Aldric talks to honestly.
+- **YUSUF** — a Christian Arab guide. His grandfather left Islam after finding something in the old texts he could not explain away. Yusuf carries that inheritance — he knows what the faith he left felt like from inside and knows what was missing. When he learns what is in the tunnels beneath Jerusalem, he is not surprised. He is only sad, the way a man is sad when he finally learns the name of a wound.
+
+**Act One Boss — EMIR DÛSHAN**
+A battlefield commander whose soldiers have been hitting the crusader flanks for weeks. In close quarters he is massive and fast. In our lore he is not Fallen — he is a man fully given over to the Fallen's service, which is its own kind of corruption. His eyes are wrong. He has been promised something.
+
+Aldric takes him apart. Not cleanly. With effort.
+
+---
+
+### ACT TWO — THE CRUCIBLE (Antioch)
+
+Seven months.
+
+The walls of Antioch are forty feet high and three miles long. The crusaders are starving. Men eat their horses and then their belts. Every morning the walls look exactly as impenetrable as the morning before.
+
+Aldric does not despair. He is too angry to despair. Every day between him and those walls is a day Elise is in there. He fights with the particular violence of a man who is spending time he cannot afford.
+
+**The Holy Lance.** A monk claims a vision — the spear that pierced Christ is buried inside the city. Half the army calls him mad. Aldric does not know if it is true. He decides to act as if it is. That decision — faith without certainty — unlocks something in him the game calls **Conviction.** It is not magic. It is what a man becomes when he stops hedging.
+
+The city falls. Renaud dies two days later. Fever. Aldric holds his hand. Renaud asks if he did enough. Aldric says yes. He meant it.
+
+Then a rider brings the message that Tomas translated weeks ago. The other men do not understand why Aldric smiles.
+
+He was already going there.
+
+**Act Two Boss — SHAMS AD-DAWLA**
+Son of the governor of Antioch. He did not flee with his father. He stayed to sell his life for as high a price as possible. He is Fallen-touched — gifted with something that makes him faster than a man should be, stronger than his frame suggests. He is the game's first enemy where Aldric has to adapt mid-fight.
+
+He dies on the steps of the citadel.
+
+---
+
+### ACT THREE — THE WALLS (Jerusalem)
+
+The approach to Jerusalem.
+
+Grown men weep when they see it. Aldric does not weep. He looks at the walls and calculates.
+
+The siege is the game's longest gauntlet — wave combat, siege engine sections, escalade up the walls under fire. The Fallen are visible here in the commanders — men who stand too still in the chaos, who give orders in voices that quiet horses, who don't bleed quite right when cut.
+
+The city falls July 15, 1099. The gates break.
+
+Aldric is through them before the dust settles.
+
+**Act Three Boss — IFTIKHAR AD-DAWLA**
+The Fatimid governor. He is negotiating his safe passage when Aldric finds him. Up close he is wrong in all the ways the Fallen are wrong. He knows where Elise is. He is not going to tell Aldric willingly.
+
+He tells Aldric.
+
+He is not built to withstand a man who does not care what happens to himself as long as he gets the information. He tells Aldric. Then Aldric makes sure he cannot warn Hariel.
+
+---
+
+### ACT FOUR — THE DESCENT (Beneath the Temple Mount)
+
+The tunnels.
+
+This is the game's underworld. The architecture is pre-crusade, pre-Islamic, pre-Roman — something older cut the stone down here. The air is wrong. The torchlight bends. Men who came down here and came back came back different.
+
+**Puzzle design lives here.** Ancient mechanisms. Seals that only open under specific conditions — candles arranged, prayers completed, relics placed. The Fallen built this place as a lock. Aldric is going to pick it.
+
+He finds the carved records — the evidence of Hariel in the cave in the 7th century. The architecture of the deception, laid in stone. Brother Tomas translates as they move. Yusuf listens and says nothing for a long time.
+
+He finds Elise. She is alive. She is furious. She has been cataloguing the tunnel layout since they brought her here because she knew he was coming and she wanted to help.
+
+He has approximately four seconds of relief before Hariel arrives.
+
+---
+
+### THE FINAL CONFRONTATION — HARIEL
+
+It has been here since before the city had its name. It wears a human shape the way a man wears a coat he does not need — out of habit, not necessity. It is not afraid of Aldric. It is genuinely curious about him.
+
+It speaks freely. The Fallen do not lie — they choose their truths.
+
+*"I gave them Abraham,"* it says. *"Moses. The prophets. Everything that was true. Everything except the one thing that would have saved them."*
+
+It gestures at the carvings on the wall.
+
+*"And they were so grateful."*
+
+It tells him this is architecture, not cruelty. That you do not build a wall from enemies — you build it from the sincere. That millions of sincere men and women have lived and died defending something built to keep them from God and never known it.
+
+*"Your God asked His son to die for them too,"* it says. *"And I made sure they would never know."*
+
+Aldric does not answer. He is not a scholar. He has heard enough.
+
+The fight is brutal and close and escalating. Hariel is not a monster. It is a fallen angel — vast intelligence, vast age, vast contempt for the limits of flesh. It fights with the patience of something that has broken armies by simply waiting.
+
+Aldric fights with the urgency of a man who has a woman behind him and a God above him and nothing left to be afraid of.
+
+He wins. Not because he is stronger. Because Hariel, who chose existence over obedience, has never once understood a man who made the opposite choice — and has no answer for him.
+
+Hariel does not die dramatically. It unmakes. The light goes out of it. What's left on the floor is just old and still.
+
+---
+
+## The Ending
+
+They come up out of the tunnels together.
+
+The city is taken. The Fallen's grip on Jerusalem is broken. The crusaders are at the Holy Sepulchre. Above them — for the first time in four centuries — the city belongs to Christendom.
+
+Aldric leads Elise to the Church of the Holy Sepulchre.
+
+He takes off his gauntlets. They both kneel on the stone.
+
+He does not pray for victory. He does not pray for safety. He does not pray for anything.
+
+He just stays there, on his knees, in the quiet, for a long time.
+
+Then he reaches into his gambeson and finds the piece of wedding veil. He looks at her. He places it on the stone.
+
+He says: *"I found it."*
+
+He means Jerusalem. He means God. He means himself. He means her — that she is here, that she is real, that she is safe, that the thing he was most afraid of losing is kneeling right beside him.
+
+They go home.
+
+---
+
+## Gameplay — GOW1 Blueprint
+
+**Camera**
+Fixed cinematic angles. The camera frames Aldric as an icon, not a person you follow. Wide shots in arenas. Tight shots in corridors. The world is staged, not open.
+
+**Combat**
+Heavy, committed, no dodge spam. Every swing costs something. Combos built from chained heavy attacks. Two weapons — the **sword** for speed and precision, the **mace** for crushing through shields and heavy armor. Execution finishers on weakened enemies triggered by the player. No magic bar — **Conviction** replaces it, built through prayer at shrines and acts of mercy, spent on powerful strikes that carry visible holy weight. The kite shield is a mechanic in itself — bash, block, and shove.
+
+**Bosses**
+Each act ends with a major boss — Fallen-touched commanders escalating to Hariel. GOW1-style: read the pattern, find the window, commit. Phase changes. Environmental hazards. Finisher sequences.
+
+**Puzzles — Woven Throughout**
+Puzzles are not saved for one section. They live between every combat encounter and story beat across all four acts, the same way GOW1 breaks up the pace constantly — you fight, you solve, you climb, you fight again. The world is full of ancient locks, crusader siege problems, and Fallen-built barriers that cannot be cut open.
+
+*Act One — The March:*
+- Blocked mountain passes requiring siege equipment to be repositioned
+- Byzantine ruins with rotating pillar mechanisms guarding supply caches
+- River crossings using counterweight platforms weighted with salvaged armor and stone
+- Collapsed aqueducts that must be rerouted to flood enemy encampments below
+
+*Act Two — Antioch:*
+- Breaching sealed postern gates using found battering rams and lever systems
+- Tunnel networks beneath the walls requiring torch navigation and pressure plate sequences
+- Catapult calibration puzzles — adjust angle and load to hit specific wall sections
+- A scripture puzzle on the doors of St. Peter's Church — symbols matched to verses Brother Tomas recites aloud
+
+*Act Three — Jerusalem:*
+- Scaling the walls using grapple points and crumbling traversal under arrow fire
+- Siege tower navigation — multi-level platforming with collapsing sections
+- Enemy war machine sabotage — disabling Greek fire emplacements through valve and pipe mechanisms
+- The gates themselves — massive ancient locks that require multiple levers thrown in sequence while enemies press in
+
+*Act Four — The Descent:*
+- Ancient seal mechanisms — rotate stone columns into alignment
+- Relic placement — find the fragment, return it to the shrine to unseal the passage
+- Firelight sequences — torches lit in order, wrong order collapses the floor
+- Water channel puzzles in flooded lower tunnels
+- The final seal before Hariel's chamber — solved not with mechanics but with prayer. Aldric kneels. The door opens.
+
+**Collectibles — The Letters**
+Elise's letters home, scattered across the campaign. Each one is voiced. Each one is the emotional spine of the game. Some reach him months late. Some never reached him at all — he finds them in a courier's bag on a dead man. Read them all.
+
+**Shrines**
+Scattered throughout each act. Kneeling at a shrine restores health, builds Conviction, and plays a brief voiceover — Aldric praying. Not performed. Not decorated. A man talking to God like a man talks to someone he trusts completely.
+
+---
+
+## Closing Note
+
+This is a game about a man who does not stop.
+
+Not because he is fearless. Because fear is not relevant. His wife is in there. God put the road there. The men between him and her will be moved.
+
+*Deus Vult.*
+
+---

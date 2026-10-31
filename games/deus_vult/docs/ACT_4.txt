@@ -1,0 +1,282 @@
+# DEUS VULT — Act Four
+### "The Descent"
+*The Tunnels Beneath the Temple Mount*
+
+---
+
+## Overview
+
+This is the underworld.
+
+The architecture beneath the Temple Mount pre-dates everything above it. Pre-Roman. Pre-Greek. Pre-Babylonian. Something cut this stone before the city had a name and built mechanisms here that no living scholar has a language for — except that the Fallen recognise them, because some of the Fallen were here when they were built.
+
+The air is wrong. The torchlight bends in directions it should not. The geometry of the tunnels is not quite Euclidean — passages that should intersect do not, rooms that should be small open into spaces that have no business being where they are.
+
+Men who came down here in prior centuries came back changed. Quieter. Or louder. Depending on what they were carrying when they went in.
+
+Aldric is carrying the veil, the mace, the sword, and three years of focused purpose. He is going to find out what that is worth.
+
+---
+
+## Story Beats
+
+### Going Down
+
+The entrance is a single door beneath the Temple Mount — sealed with mechanisms that Brother Tomas recognises from the rubbings he took in Antioch. The same script. The same symbolic language. Older than the surface city by centuries.
+
+Tomas opens the first seal. Aldric pushes the door.
+
+The air that comes up is cold in the way the church door in Antioch was cold — not temperature. Something else. The absence of whatever it is that makes places feel inhabited by normal things.
+
+They go down — Aldric first, then Tomas, then Yusuf, who pauses at the threshold and says something in Arabic under his breath. A prayer. His own. Then he follows.
+
+---
+
+### The Architecture of the Deception — Discovery Sequence
+
+The first major chamber they reach is a record room. Walls covered floor to ceiling in carved text — the same script from the door, but extensive. Thousands of words.
+
+Tomas begins translating immediately, walking and reading, his torch moving across the walls. He narrates as they move.
+
+This is how the players learns the full truth — not through a single revelation but through progressive discovery across the descent. Each chamber reveals another layer:
+
+**Chamber One:** The Watchers. The Fallen who stayed in the world. Their names, their assignments, their centuries. Hariel's name appears repeatedly.
+
+**Chamber Two:** The 7th century. The cave. The man. The whispered words. The architecture of the faith — what was taken from the Old Testament, what was preserved, what was removed and why. The removal of Christ rendered in clinical theological detail. A surgery. A very precise surgery.
+
+**Chamber Three:** The purpose. Why Jerusalem. What the city sits on — not spiritually but physically. A description of what is beneath even these tunnels, a seam in the world where the boundary between creation and what preceded creation runs thin. The Fallen are not holding Jerusalem for politics or pride. They are holding the lid on something.
+
+Yusuf reads one wall and is quiet for a long time.
+
+*"My grandfather found something like this,"* he says finally. *"In an old text. He couldn't explain it. He said the faith he had been given felt like a room with no windows. He went looking for the window."*
+
+He touches the carved text.
+
+*"He found it."*
+
+---
+
+### The Rotating Stone Seals — Puzzle Section One
+
+The descent is gated by seal mechanisms — stone columns arranged in chambers that must be rotated into correct alignment before the passage beyond will open. The alignment key is always present in the chamber itself — in the carvings on the walls, in the orientation of architectural features, in the wear patterns left by whoever used this place before.
+
+**Puzzle Type:** Four stone columns in a chamber, each with symbols on eight faces. The correct face for each column is indicated by a pattern in the floor mosaic that the player must find and interpret. Wrong alignments trigger pressure changes in the room — the ceiling lowers fractionally with each wrong attempt, resetting only when the player steps back to the entrance.
+
+Three of these chambers on the descent, increasing in complexity.
+
+---
+
+### The Relics — Puzzle Section Two
+
+Scattered through the tunnels are fragments — pieces of things that should not be here. A shard of what looks like the Ark of the Covenant. A fragment of the original stone tablets. Things the Fallen brought down here for safekeeping or for leverage.
+
+**Puzzle:** Specific relic fragments must be identified and returned to their corresponding shrines — alcoves carved with matching iconography. Correct placement unseals the next passage and has a secondary effect: the returned relic radiates warmth, pushing back the wrongness of the tunnel atmosphere in its radius. The tunnels become slightly more navigable as relics are restored.
+
+The wrong relic in a shrine causes a violent rejection — the shrine expels it, and the hostile response wakes whatever is sleeping in the adjacent passage.
+
+---
+
+### The Firelight Sequence — Puzzle Section Three
+
+A long passage where the only light is from wall-mounted torch brackets — but the torches must be lit in a specific sequence or the floor collapses in sections.
+
+**Puzzle:** The correct sequence is indicated by the faded fresco on the ceiling — a narrative scene depicting the Annunciation, the events in order from left to right. The torches correspond to moments in the scene. Light them in narrative order. The wrong order causes a section of floor to drop, creating a traversal obstacle.
+
+At the far end of the passage: the sound of someone moving. Not enemies.
+
+---
+
+### Finding Elise
+
+She is in a chamber off the main passage — not a cell, not a cage. A room. Furnished. The Fallen did not mistreat her. They needed her intact and they needed her to be a reason, not a wound.
+
+She has been here for months. She is thinner. She has been cataloguing the tunnel layout in charcoal on the chamber floor since the second week, a meticulous map of every passage she could observe or deduce, because she knew he was coming and she wanted to be useful when he arrived.
+
+She is furious it took this long. This is the correct response and he knows it.
+
+He has approximately four seconds of holding her before Brother Tomas says, very quietly: *"He's here."*
+
+---
+
+## Mid-Boss — SAMAEL
+### *"The Angel of Death — The Lock"*
+
+**Lore:**
+Samael is not like the Fallen. He did not choose to stay. He was stationed here — the angel of death, the accuser, the one who stands between the living and what comes after. In Jewish tradition he is the angel who wrestled Jacob. In Christian apocrypha he is the adversary in the court of Heaven, not Satan but something adjacent — the prosecuting attorney of the divine order.
+
+He is not evil. He is a function. And his function, in this place, at this moment, is to be the last door before Hariel.
+
+He does not want to be here. He has been here a very long time. The Fallen bound him into the tunnels as a guardian — a lock that required killing something that was not supposed to be killable. He has been waiting for someone capable of releasing him.
+
+**The Reveal:**
+Samael appears not as a monster but as a man — tall, pale, armored in something that is not quite metal, holding a spear that is not quite a spear. He looks at Aldric with recognition.
+
+*"You,"* he says. Not a threat. An observation. *"Finally."*
+
+He does not explain further. He attacks. He has been a lock for long enough. He needs to be opened.
+
+**The Fight:**
+Samael is precise where the jinn were powerful. He fights like an angel — perfect economy of motion, no wasted energy, every attack targeted at a specific vulnerability. He has been watching men fight for thousands of years. He knows every technique Aldric has.
+
+What he doesn't know is which way Aldric will adapt. That is the fight — Aldric must break his own patterns, improvise, become unpredictable to something that has seen everything predictable.
+
+Phase one: Samael tests Aldric's repertoire. He blocks, counters, redirects. He is not trying to win — he is assessing.
+
+Phase two: Samael stops holding back. The spear moves faster than it should. The armor absorbs blows that should land. This is the longest phase — the hardest fight in the game until Hariel. The environment offers nothing useful. It is just two opponents in a stone room.
+
+Phase three: Aldric lands a Conviction strike. Samael stumbles — not from damage but from something else. Recognition. He looks at Aldric and nods, fractionally.
+
+*"Sufficient,"* he says.
+
+He steps aside. The passage beyond him is open.
+
+He does not die. He was never going to die here. He was always going to step aside when someone worthy came through.
+
+What worthy means in this context the game does not fully explain. Aldric doesn't ask. He walks past.
+
+---
+
+### The Water Channels — Puzzle Section Four
+
+The lower tunnels are partially flooded — ancient water management systems, still functional, the channels cut to drain the area beneath the Temple Mount. The Fallen redirected them to seal the lowest passages.
+
+**Puzzle:** A series of sluice gates control the water levels across multiple connected chambers. Lowering one section raises another. The correct configuration drains the path forward while maintaining the level in a chamber that cannot be allowed to drain (it contains something in suspension that, exposed to air, destabilises). The solution requires working through the system from the downstream end backward.
+
+Yusuf manages the gates while Aldric and Tomas move through the draining passages.
+
+---
+
+### The Final Seal
+
+Before Hariel's chamber: one last door.
+
+It has no mechanism. No lever. No sequence to solve. No relic to return.
+
+It is a door that opens for one thing only.
+
+Aldric knows what to do. He kneels.
+
+He prays. Not for victory. Not for strength. Not for anything. He simply reports. He is here. He has done what was asked. Whatever comes next — that is in God's hands, not his.
+
+The door opens.
+
+---
+
+## Final Boss — HARIEL
+### *"The Architect — The Whisper in the Cave"*
+
+**Lore:**
+Hariel is not the most powerful of the Fallen. It is not the most ancient. What makes it the final enemy is that it is the most patient, the most deliberate, the most certain that what it built was the correct move. It does not believe it sinned. It believes it solved a problem.
+
+In the 7th century Hariel walked into a cave outside Mecca and found a man in the dark — sincere, searching, desperate for God. Hariel gave him God. Or something close enough that the man could not tell the difference. A faith threaded from genuine truth — Abraham, Moses, the prophets, the one God, the moral law — with one absence. The Christ. The bridge. The thing that makes the law survivable.
+
+Hariel has been in Jerusalem for three years waiting for this. It has been in the world for millennia. It is very tired. It is also utterly convinced.
+
+**The Chamber:**
+Vast. The oldest space in the tunnels — at the bottom of the seam, the place where the boundary runs thinnest. The walls are not carved here. They glow, faintly, with something that is not light. The air tastes like the moment before lightning.
+
+Hariel is already there when Aldric arrives. It has been waiting.
+
+**The Confrontation:**
+It wears a human shape the way a man wears a coat he does not need — out of habit, not necessity. It is not afraid of Aldric. It is genuinely, carefully curious.
+
+It speaks freely. The Fallen do not lie. They choose which truths to use.
+
+*"I gave them Abraham. Moses. The prophets. Everything that was true. Everything except the one thing that would have saved them."*
+
+It gestures at the walls.
+
+*"And they were so grateful."*
+
+It tells him this is architecture, not cruelty. That you do not build a wall from enemies — you build it from the sincere. That millions of men and women have lived and died in good faith defending something built to keep them from God.
+
+*"Your God asked His son to die for them too,"* it says. *"And I made sure they would never know."*
+
+It pauses. Looks at him.
+
+*"Does that make you angry?"*
+
+Aldric says: *"Yes."*
+
+*"Good,"* Hariel says. *"I wanted to see what that looks like."*
+
+It attacks.
+
+**The Fight:**
+Hariel does not fight with the brute force of the jinn or the precision of Samael. It fights with intelligence — it has watched every fight Aldric has had on this campaign. It knows his patterns. It knows his tells. It knows how he used the Conviction strike against the Ifrit, the Ghoul, the Marid.
+
+Phase one: Hariel mirrors Aldric's fighting style back at him. It has spent three years watching through the Ghoul, through Iftikhar, through the garrison commanders. It knows his measure. The fight feels wrong from the start — like fighting someone who has studied him.
+
+Phase two: Aldric adapts — the same adaptation that worked against Samael but faster, more radical. Hariel adapts in turn. This is a chess match at combat speed. The player must break patterns deliberately, create false patterns to bait responses, punish the predictions.
+
+Phase three: Hariel begins to show its age. Not weakness — age. It has been carrying the weight of what it built for fourteen centuries. The certainty that it was right has been the only thing holding it together and Aldric, standing here, having come through everything between Normandy and this chamber, is evidence that it was wrong. Not argument. Evidence.
+
+The human form cracks. Not dramatically — hairline fractures in the certainty it has been wearing. It becomes less composed. Faster. More desperate.
+
+Aldric hits it with the full Conviction strike.
+
+**The Death:**
+Hariel does not die dramatically. It unmakes — the light goes out of it piece by piece, the certainty dissolving, the shape it has held for millennia losing coherence. What is left on the floor is very old and very still.
+
+It says one thing at the end. Not to Aldric. To something above the ceiling that only it can see.
+
+*"I was wrong,"* it says.
+
+Then the light goes out completely.
+
+Aldric stands in the quiet for a moment. He crosses himself. He picks up the mace. He turns around.
+
+Elise is there. She has been there since the door opened — she followed him in. She saw all of it.
+
+She does not say anything. She takes his hand.
+
+They go up.
+
+---
+
+## Puzzles Summary — Act Four
+
+| Puzzle | Location | Mechanic |
+|--------|----------|----------|
+| Rotating Stone Seals (x3) | Descent passages | Column alignment from floor mosaic |
+| Relic Restoration | Scattered chambers | Fragment identification, shrine matching |
+| Firelight Sequence | Long passage | Torch order from ceiling fresco |
+| Water Channel Management | Flooded lower tunnels | Sluice gate configuration, upstream-downstream logic |
+| The Final Seal | Hariel's antechamber | Prayer. Aldric kneels. The door opens. |
+
+---
+
+## Companions — Status at End of Act Four
+
+- **Brother Tomas** — has translated everything. He will spend the rest of his life writing about what he saw here. He does not know if anyone will believe him. He writes it anyway.
+- **Yusuf** — stands in the empty chamber where Hariel unmaking itself and is quiet for a very long time. Then he prays. His prayer. His faith. The one his grandfather crossed to find. It feels correct in a way it never has before — because now he knows what the gap was.
+
+---
+
+## The Ending
+
+They come up out of the tunnels and into Jerusalem.
+
+The city is taken. The Fallen's hold on it is broken. The crusaders are at the Holy Sepulchre — the sound of men praying, the sound of men weeping, the sound of something releasing that has been held too tight for four centuries.
+
+Aldric leads Elise through the city to the Church of the Holy Sepulchre.
+
+He takes off his gauntlets. They both kneel on the stone.
+
+He does not pray for victory. He does not pray for safety. He does not pray for anything. He has nothing left to ask for. Everything he needed is already here.
+
+He stays on his knees, in the quiet, for a long time.
+
+Then he reaches into his gambeson. The piece of wedding veil — carried from Normandy to Jerusalem, through seven months of siege, through the death of his oldest friend, through jinn and ghouls and storm-beings and the angel of death and the architect of the greatest lie in human history.
+
+He looks at Elise.
+
+He places it on the stone.
+
+He says: *"I found it."*
+
+He means Jerusalem. He means God. He means himself. He means her — kneeling right beside him, alive, real, safe, exactly where she should be.
+
+They go home.
+
+---

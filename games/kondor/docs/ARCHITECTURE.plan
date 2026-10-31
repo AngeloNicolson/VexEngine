@@ -1,0 +1,268 @@
+# Kondor Engine Architecture Plan
+
+## North Star
+
+Kondor is a learning engine built toward a Frostbite-inspired, data-oriented
+architecture. The goal is not to copy Frostbite's scale, tooling, or proprietary
+implementation. The goal is to adopt the engineering principles that make that
+style of engine work:
+
+- systems own contiguous data;
+- hot frame loops operate on arrays, not pointer graphs;
+- handles connect systems instead of object references;
+- rendering is fed by packed, precomputed submission data;
+- platform, renderer, game state, and tools have strict boundaries;
+- debug tooling exposes the engine's data model directly.
+
+This document is the working architecture plan for that direction.
+
+## Architectural Rules
+
+1. Data ownership lives in systems, not entities.
+2. Entity IDs and typed handles are the public identity layer.
+3. Avoid virtual per-object update calls in frame-critical paths.
+4. Avoid heap allocation inside normal per-frame update/render loops.
+5. Transform, mesh, camera, input, visibility, and render submission are separate concerns.
+6. Vulkan-specific types stay behind the renderer/backend boundary.
+7. Runtime assets are not source assets. Imported/cached runtime data should become its own layer.
+8. Debug UI reads system state through explicit debug/stat APIs, not private data leaks.
+
+## Current Shape
+
+The repo currently has these important pieces:
+
+- `engine/ecs`: transform data, handles, hierarchy, dirty propagation.
+- `engine/renderer`: mesh, vertex, camera, renderer-facing abstractions.
+- `engine/backend/vulkan`: device, swapchain, and pipeline implementation.
+- `engine/platform`: window and input.
+- `engine/gui`: ImGui layer.
+- `engine/loader`: OBJ loader.
+- `main.cpp`: still acts as composition root and sample application.
+
+The current transform work is the strongest DOD foundation. The next step is to
+keep pushing that pattern outward so the engine becomes system-first instead of
+object-first.
+
+## Target Runtime Pipeline
+
+```text
+Platform
+  -> poll window/input events
+  -> write input state arrays
+
+Game/Application
+  -> consume input state
+  -> issue high-level simulation commands
+  -> mutate ECS/system data through handles
+
+Transform System
+  -> update dirty local/world transforms
+  -> maintain hierarchy and packed world matrices
+
+Visibility System
+  -> read camera + bounds + world transforms
+  -> produce visible render item indices
+
+Render World / Submission
+  -> collect mesh/material/transform handles
+  -> sort/batch into render packets
+
+Renderer Frontend
+  -> consume render packets
+  -> build backend-agnostic frame description
+
+Vulkan Backend
+  -> own Vulkan objects
+  -> record command buffers
+  -> submit/present
+
+Debug UI
+  -> inspect stats, systems, assets, frame data
+```
+
+## System Boundaries
+
+### Platform
+
+Owns OS/window integration and raw input collection.
+
+Must not know about transforms, meshes, Vulkan pipelines, or game entities.
+
+### Input
+
+Owns current and previous input state.
+
+Target shape:
+
+- packed key/button state arrays;
+- mouse delta, wheel, and cursor state;
+- action mapping layer later, after raw state is stable.
+
+### Transform System
+
+Owns all local/world transform data.
+
+Target shape:
+
+- handle-based creation/destruction;
+- dense SoA or tightly packed arrays;
+- dirty propagation;
+- parent-before-child update order;
+- world matrix output buffer for render/visibility systems;
+- optional bounds center/radius adjacency for culling later.
+
+### Mesh / Geometry
+
+Owns CPU-side mesh data and GPU upload handles.
+
+Target shape:
+
+- imported mesh data becomes runtime mesh resources;
+- vertex/index buffers are backend resources referenced by handles;
+- mesh instances reference mesh handles, not raw vertices.
+
+### Visibility
+
+Owns culling data and visible set generation.
+
+Target shape:
+
+- frustum culling over packed bounds and transform data;
+- output visible render item indices;
+- later: spatial cells, portals, occlusion, or clustered structures.
+
+This is where the Frostbite "cull lots of simple packed data quickly" lesson
+should become visible in the engine.
+
+### Renderer Frontend
+
+Owns backend-agnostic render submission.
+
+Target shape:
+
+- render items contain mesh handle, material handle, transform index, sort key;
+- render lists are built once per frame;
+- sorting and batching happen before backend submission;
+- no application code records Vulkan commands directly.
+
+### Vulkan Backend
+
+Owns Vulkan-specific resources and command execution.
+
+Target shape:
+
+- device, swapchain, render pass/pipeline or dynamic rendering setup;
+- GPU buffers/images/samplers/descriptors;
+- command buffer recording;
+- sync and presentation.
+
+Vulkan headers and handles should not leak into ECS, platform, loader, or game
+simulation code.
+
+### Assets
+
+Owns source import and runtime resource identity.
+
+Target shape:
+
+- source formats: OBJ now, more later;
+- imported runtime cache format later;
+- asset handles decouple game code from file paths;
+- renderer receives runtime mesh/material/texture handles.
+
+### Debug Tools
+
+Own engine inspection, not engine behavior.
+
+Target shape:
+
+- frame time and renderer stats;
+- transform/entity browser;
+- camera controls/state;
+- resource lists;
+- visible set and culling debug views.
+
+## Data Model
+
+Use handles for cross-system references:
+
+```cpp
+using EntityID = uint32_t;
+using TransformID = uint32_t;
+using MeshID = uint32_t;
+using MaterialID = uint32_t;
+using CameraID = uint32_t;
+```
+
+Handles should eventually include generation counters so stale references can be
+detected:
+
+```cpp
+struct Handle {
+    uint32_t index;
+    uint32_t generation;
+};
+```
+
+For now, simple integer handles are acceptable while the engine is small, but new
+systems should avoid raw pointers as stable identity.
+
+## Frame Loop Target
+
+```cpp
+while (running) {
+    platform.pollEvents();
+    input.beginFrame();
+
+    app.update(input, dt);
+
+    transforms.updateDirty();
+    visibility.buildVisibleSet(camera, transforms, renderWorld);
+    renderer.submit(renderWorld, visibility);
+
+    debug.draw();
+    renderer.present();
+}
+```
+
+The important principle is that each stage consumes stable outputs from the
+previous stage. Avoid hidden bidirectional ownership between systems.
+
+## Near-Term Milestones
+
+1. Extract `main.cpp` into a small application/composition root.
+2. Add an `Engine` or `Runtime` object that owns platform, input, renderer, ECS, assets, and GUI.
+3. Move demo scene creation out of renderer/backend code.
+4. Introduce render items: mesh handle + transform handle + material placeholder.
+5. Keep Vulkan backend isolated behind renderer-facing methods.
+6. Add a visibility pass, even if the first version only returns all render items.
+7. Add generation-aware handles once creation/destruction becomes common.
+8. Replace direct file-path mesh use with an asset/resource layer.
+
+## Medium-Term Milestones
+
+1. Transform hierarchy sorting and stable packed storage.
+2. Frustum culling over arrays of bounds.
+3. GPU buffer allocator for dynamic transform/render data.
+4. Material and shader resource model.
+5. Runtime asset cache format.
+6. Debug inspector for transforms, meshes, visible sets, and GPU stats.
+7. Job-friendly system update boundaries.
+
+## Decisions To Preserve
+
+- Prefer simple arrays and explicit passes over opaque object trees.
+- Prefer boring handles over clever ownership.
+- Prefer measured hot-path improvements over premature SIMD.
+- Keep high-level architecture backend-agnostic even while Vulkan is the only backend.
+- Let `docs/TRANSFORM_SYSTEM_DESIGN.md` remain the detailed transform design; this file is the engine-level plan.
+
+## Non-Goals For Now
+
+- Full editor architecture.
+- Network replication.
+- Streaming world system.
+- Custom memory allocator everywhere.
+- Multithreaded job system before the single-threaded data flow is clean.
+- Multiple rendering backends.
+

@@ -4,10 +4,16 @@ project(Kondor_Engine)
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
 find_package(Vulkan REQUIRED)
 find_package(PkgConfig REQUIRED)
 pkg_search_module(GLFW REQUIRED glfw3)
+
+# ===== GLM (vendored, header-only) =====
+# Vendored under third_party so the project builds without a system glm.
+# Headers are included as <glm/...>, so the include root is third_party/.
+set(GLM_INCLUDE_DIR ${CMAKE_CURRENT_SOURCE_DIR}/third_party)
 
 # ===== IMGUI =====
 set(IMGUI_DIR ${CMAKE_CURRENT_SOURCE_DIR}/third_party/imgui)
@@ -47,6 +53,7 @@ add_library(kondor STATIC ${ENGINE_SOURCES})
 target_include_directories(kondor PUBLIC
   ${Vulkan_INCLUDE_DIRS}
   ${GLFW_INCLUDE_DIRS}
+  ${GLM_INCLUDE_DIR}
   ${IMGUI_DIR}
   ${IMGUI_DIR}/backends
   ${CMAKE_CURRENT_SOURCE_DIR}/engine
@@ -67,7 +74,7 @@ target_link_libraries(kondor PUBLIC
 )
 
 # ===== MAIN EXECUTABLE =====
-add_executable(Kondor main.cpp)
+add_executable(Kondor engine/main.cpp)
 
 # Link against engine
 target_link_libraries(Kondor PRIVATE kondor)
@@ -86,8 +93,8 @@ set(SHADER_OUTPUT_DIR "${CMAKE_BINARY_DIR}/shaders")
 file(MAKE_DIRECTORY ${SHADER_OUTPUT_DIR})
 
 file(GLOB SHADER_SOURCES
-    "shaders/*.vert"
-    "shaders/*.frag"
+    "games/kondor/shaders/*.vert"
+    "games/kondor/shaders/*.frag"
 )
 
 foreach(SHADER ${SHADER_SOURCES})

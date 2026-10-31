@@ -1,0 +1,223 @@
+# DEUS VULT — Act Two
+### "The Crucible"
+*The Siege of Antioch — October 1097 to June 1098*
+
+---
+
+## Overview
+
+Seven months.
+
+The walls of Antioch are forty feet high and three miles long and every morning they look exactly as impenetrable as the morning before. The crusaders are starving. Disease moves through the camp faster than Seljuk arrows. Men eat their horses, then their belts, then whatever they can find in the dirt.
+
+Aldric does not despair. He is too angry to despair. Every day he is not inside those walls is a day Elise is in Jerusalem. He fights with the particular violence of a man spending time he cannot afford.
+
+This act is the game's crucible — it breaks everything that is not essential. Renaud dies here. The Holy Lance is found here. The Conviction system unlocks fully here. And something ancient sleeping under Antioch wakes up when the walls finally fall.
+
+---
+
+## Story Beats
+
+### Arrival — The Walls
+
+The camera opens wide. The column halts. The walls stretch from edge to edge of the frame.
+
+Aldric looks at them for a long moment. Then he starts looking for the weak points.
+
+The siege is established quickly — the crusader camps, the supply problems, the disease. The game doesn't linger on misery for its own sake. It moves. Aldric moves. There is always something to do, something to fight, something to solve.
+
+---
+
+### Renaud — The Slow Decline
+
+Renaud gets sick in the third month. He doesn't tell Aldric immediately — he keeps up, keeps fighting, makes the same jokes. Aldric notices when he stops eating.
+
+This plays out across the act in quiet moments between encounters. Renaud sitting when he used to pace. Renaud's grip on his sword not quite right. The jokes getting shorter.
+
+Aldric doesn't address it directly. He just stays closer. That is what he can do.
+
+---
+
+### The Postern Gate — Puzzle Section One
+
+Intelligence from a captured soldier: a postern gate on the north wall is sealed from the inside with a Byzantine lock mechanism — it was never updated when the Seljuks took the city. If it can be breached from the outside it opens a route for a small force.
+
+Aldric goes with Yusuf and four men.
+
+**Puzzle:** The postern gate has an external maintenance panel — Byzantine engineering, lever-based, but the levers have been partially damaged by weather and one is missing entirely. A replacement must be fashioned from materials in the area (a broken cart axle, found nearby) and the sequence determined from Byzantine numerals carved into the panel frame. Wrong sequences trigger an alarm bell inside the wall.
+
+The gate opens. The small force gets in. Gets the intelligence they came for. Gets out before the garrison knows they were there.
+
+Yusuf, on the way back: *"You read Byzantine engineering."*
+
+Aldric: *"I read the numbers."*
+
+Yusuf nods. This is more than most crusader knights he's met.
+
+---
+
+### The Tunnel Networks — Puzzle Section Two
+
+Seljuk forces have been using tunnel networks beneath the walls to move supplies and launch surprise attacks on the crusader trenches. Aldric is sent to find them and collapse them.
+
+**Puzzle:** The tunnels are dark — torch navigation, limited visibility. Pressure plates in the floor trigger collapse of certain sections (a Seljuk countermeasure). The safe path through requires reading the stone — fresher mortar, different stonework, the marks left by the people who built the traps. Yusuf reads them. Aldric clears what's in the way.
+
+The tunnels also reveal something else — sections that predate the Seljuk occupation, predate the Byzantine city above, predate anything that should be here. Older stone. Older carvings. The same script that was pressed into Aldric's door.
+
+Brother Tomas takes a rubbing of the carvings. He will not say what they mean until he has thought about it longer.
+
+---
+
+### The Holy Lance
+
+Month five. A monk named Peter Bartholomew claims a vision: the lance that pierced Christ's side at the Crucifixion is buried beneath the Church of St. Peter inside the city.
+
+The army splits. Half call him a madman. Half call him a prophet. The argument turns violent in places.
+
+Aldric does not argue. He asks Brother Tomas one question: *"Is it possible?"*
+
+Tomas thinks about this seriously. *"The spear that ended God's mortal life? Yes. I think it is possible it still exists."*
+
+*"Then we act as if it does."*
+
+This is the moment Conviction unlocks in full. Not certainty — Aldric does not know if Peter Bartholomew is a prophet or a lunatic. He decides the question is irrelevant. You act on faith or you act on doubt. He knows which one of those has ever moved anything.
+
+**The St. Peter's Church Door — Puzzle Section Three**
+
+To reach the location Peter Bartholomew described requires getting through the sealed interior doors of St. Peter's Church — sealed not by lock but by a Byzantine theological puzzle built into the door itself. A series of symbols arranged on rotating rings must be aligned correctly. The correct answer is the liturgical sequence of the Passion — the stations, in order, rendered in Byzantine iconographic shorthand.
+
+Brother Tomas recites them aloud as Aldric turns the rings.
+
+When the sequence completes the door opens inward and the air that comes out is cold in a way that has nothing to do with temperature.
+
+They find the lance. Or they find something. A spear fragment in a sealed reliquary beneath the floor, ancient, unrusted, the iron warm to the touch.
+
+Whether it is the Holy Lance the game does not confirm. What it does is show what happens to the men who see it — they stand up straighter. The thing Aldric feels holding it is not magic. It is the opposite of doubt.
+
+---
+
+### The Catapult Calibration — Puzzle Section Four
+
+The assault requires bringing down a specific section of the northern wall — a section where intelligence suggests the interior fortification is weakest. The crusader catapults have the range but the accuracy is wrong.
+
+**Puzzle:** A calibration system — adjust the catapult arm angle using a winch mechanism, adjust the counterweight load using available stone and salvage, sight the target using a Byzantine surveying instrument found in the engineers' abandoned camp. Trial shots are possible but each one alerts the garrison. The puzzle is solve it in minimum attempts.
+
+When the wall section comes down the assault begins.
+
+---
+
+### The Fall of Antioch
+
+The city falls from the inside — a traitor in the garrison opens the gate for Bohemond of Taranto. The crusaders pour in.
+
+The combat here is the act's longest sequence — street fighting, house to house, the garrison making the crusaders pay for every yard. Aldric is in the front. He is always in the front. Not for glory — it is simply the most efficient geometry for what he is trying to do.
+
+Antioch falls. The crusaders hold it. Then Kerbogha's relief army arrives and besieges them in turn — starving crusaders now trapped inside the walls they just took.
+
+The sally. June 1098. Starving, outnumbered, the crusaders march out to meet Kerbogha's army in the open field. Contemporaries called it miraculous. Kerbogha's forces broke and ran.
+
+Aldric is in the front of the sally. What he notices is that Kerbogha's forces don't just lose — they panic. Something in the Fallen's hold on them has slipped. The Ifrit was their anchor. Without it something in the spiritual architecture of their confidence is cracked.
+
+He files this away. He keeps moving.
+
+---
+
+### Renaud
+
+Two days after Antioch falls, Renaud cannot get up.
+
+Aldric sits with him. There is no dramatic scene. No speech. Renaud asks if he was useful. Aldric tells him yes — specifically, by name, the things Renaud did that mattered. He does not generalise. He does not comfort. He witnesses.
+
+Renaud asks about Elise. Aldric tells him she is alive and he is going to get her.
+
+Renaud says: *"Good. She's better than you deserve."*
+
+Aldric says: *"I know."*
+
+Renaud dies before morning. Aldric buries him himself.
+
+He finds the piece of wedding veil that night — pulling arrows from his gambeson by the graveside fire, and it falls into his hand. He sits down. He cannot stand for a long time.
+
+When he stands up something has simplified in him. Everything that was not essential has been removed by the seven months and the grave and the scrap of cloth. What remains is clear and hard and sufficient.
+
+---
+
+### The Message Arrives
+
+A rider from the rear of the column brings the steward's letter — sent months ago, only now catching up.
+
+Aldric already knows what it says. He reads it anyway. He folds it carefully and puts it with the piece of veil.
+
+The other men don't understand why he looks almost relieved.
+
+He was already going there.
+
+---
+
+## Boss — THE GHOUL
+### *"The Face-Thief"*
+
+**Lore:**
+The Ghoul is a jinn of the battlefield and the grave — in Islamic lore it haunts places of death, consumes the flesh of the fallen, and takes the shape of the last person it ate. It can hold a form indefinitely. It has been in the Antioch siege camp for months, walking around in the faces of dead crusaders, learning names, learning relationships, reporting back to the Fallen on what it finds.
+
+It has been in the camp since the second month. It has worn at least six faces. The crusaders have been talking to it. Confessing to it. Trusting it.
+
+**The Reveal:**
+Brother Tomas identifies it — something in the catacombs, an old text, a specific test. Spill the blood of what you suspect on holy ground and if it is not what it claims to be the form will slip.
+
+Aldric finds it wearing Renaud's face.
+
+This is the most disturbing moment in the game. Not because of violence — because of the particular horror of seeing your dead friend's face look at you with something behind the eyes that was never Renaud. The Ghoul chose it deliberately. The Fallen told it to. They wanted to see if it would slow him down.
+
+It does not slow him down. It makes him very, very focused.
+
+**The Fight:**
+Phase one: the Ghoul shifts between the faces of dead crusaders Aldric knew — trying to use hesitation as a weapon. The game requires the player to commit. Hesitation is punished. Recognition is irrelevant. What matters is what is behind the face.
+
+Phase two: the faces stop working. The Ghoul drops the pretense and shows its true form — a collapsing, reforming mass of half-faces, too many mouths, the wrongness of something that has eaten so many shapes it no longer has one of its own.
+
+Phase three: weakened, it tries to take Aldric's face — a grab attack that, if landed, briefly inverts the player's controls as it tries on his identity. Breaking free requires a Conviction strike.
+
+**The Execution:**
+The Ghoul, formless and desperate, tries to flee into the ground. Aldric's mace, on a Conviction strike, pins it to the stone. He holds it there until it stops.
+
+It dies in Renaud's face. He does not look away.
+
+He buries it separately. Away from Renaud. Not together.
+
+---
+
+## Puzzles Summary — Act Two
+
+| Puzzle | Location | Mechanic |
+|--------|----------|----------|
+| Postern Gate | North wall exterior | Byzantine lever sequence, improvised component |
+| Tunnel Network | Subsurface beneath walls | Pressure plate navigation, stonework reading |
+| St. Peter's Church | Interior of Antioch | Rotating icon rings, Passion sequence |
+| Catapult Calibration | Crusader siege line | Winch angle, counterweight load, surveying instrument |
+
+---
+
+## Companions — Status at End of Act Two
+
+- **Renaud** — dead. Buried outside Antioch's walls by Aldric's own hands.
+- **Brother Tomas** — has the rubbing of the older carvings. Has a theory he is not ready to share. He is more afraid than he has been at any point. He keeps fighting anyway. That is what faith is for.
+- **Yusuf** — has been quiet since the Ghoul. He knows what Ghouls are. He knows what they mean about what the crusaders are walking into. He is still walking into it. He has his own reasons.
+
+---
+
+## Transition to Act Three
+
+The column moves south.
+
+Weeks of march. The land changes — desert edge, scrub, the ancient roads of civilisations that are rubble now. The army is smaller than it was. Harder. The softness has been burned off.
+
+Jerusalem appears on the horizon on a clear morning.
+
+Grown men weep when they see it.
+
+Aldric does not weep. He looks at the walls and sees the distance he still has to cover.
+
+He starts walking faster.
+
+---
